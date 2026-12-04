@@ -13,37 +13,37 @@
 				},
 				{
 					"slug": "base-2",
-					"color": "light-dark(#eeeeee, #2d2d2d)",
+					"color": "light-dark(#f2f2f2, #2d2d2d)",
 					"name": "Base / Two"
 				},
 				{
 					"slug": "contrast",
-					"color": "light-dark(#404040, #e0e0e0)",
+					"color": "light-dark(#363d39, #e0e7e2)",
 					"name": "Contrast"
 				},
 				{
 					"slug": "contrast-2",
-					"color": "light-dark(#6f6f6f, #b0b0b0)",
+					"color": "light-dark(#666e68, #aebdb4)",
 					"name": "Contrast / Two"
 				},
 				{
 					"slug": "contrast-3",
-					"color": "light-dark(#333333, #f0f0f0)",
+					"color": "light-dark(#176b65, #81c9bb)",
 					"name": "Contrast / Three"
 				},
 				{
 					"slug": "border",
-					"color": "light-dark(#d6d6d6, #404040)",
+					"color": "light-dark(#ced9d1, #42564b)",
 					"name": "Border"
 				},
 				{
 					"slug": "border-light",
-					"color": "light-dark(#eeeeee, #2d2d2d)",
+					"color": "light-dark(#f2f2f2, #2d2d2d)",
 					"name": "Border Light"
 				},
 				{
 					"slug": "highlight",
-					"color": "light-dark(#fff9c0, #3a3a1a)",
+					"color": "light-dark(#f3edc8, #3c4025)",
 					"name": "Highlight"
 				}
 			]
@@ -54,6 +54,11 @@
 					"fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
 					"slug": "system",
 					"name": "System"
+				},
+				{
+					"fontFamily": "Georgia, 'Times New Roman', serif",
+					"slug": "serif",
+					"name": "Serif"
 				},
 				{
 					"fontFamily": "Monaco, Consolas, 'Andale Mono', 'DejaVu Sans Mono', monospace",
@@ -118,18 +123,24 @@
 			},
 			"h1": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--serif)",
+					"fontWeight": "400",
 					"fontSize": "var(--wp--preset--font-size--x-large)",
 					"lineHeight": "1.3"
 				}
 			},
 			"h2": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--serif)",
+					"fontWeight": "400",
 					"fontSize": "var(--wp--preset--font-size--x-large)",
 					"lineHeight": "1.4"
 				}
 			},
 			"h3": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--serif)",
+					"fontWeight": "400",
 					"fontSize": "var(--wp--preset--font-size--large)",
 					"lineHeight": "1.4"
 				}

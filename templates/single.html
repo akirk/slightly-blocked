@@ -8,10 +8,15 @@
 		<article class="wp-block-group hentry">
 			<!-- wp:group {"className":"entry-header","layout":{"type":"default"}} -->
 			<div class="wp-block-group entry-header">
-				<!-- wp:post-title {"level":1,"className":"entry-title"} /-->
-				<!-- wp:group {"className":"entry-meta","layout":{"type":"flex","flexWrap":"nowrap"}} -->
-				<div class="wp-block-group entry-meta">
+				<!-- wp:post-title {"level":1,"isLink":true,"className":"entry-title"} /-->
+				<!-- wp:group {"className":"entry-meta article-meta","layout":{"type":"default"}} -->
+				<div class="wp-block-group entry-meta article-meta">
+					<!-- wp:activitypub/follow-me {"selectedUser":"inherit"} -->
+					<div class="wp-block-activitypub-follow-me"></div>
+					<!-- /wp:activitypub/follow-me -->
 					<!-- wp:post-date /-->
+					<!-- wp:post-terms {"term":"category","prefix":"Categories: ","className":"cat-links"} /-->
+					<!-- wp:post-terms {"term":"post_tag","prefix":"Tags: ","className":"tags-links"} /-->
 				</div>
 				<!-- /wp:group -->
 			</div>
@@ -23,12 +28,6 @@
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:group {"className":"entry-footer","layout":{"type":"default"}} -->
-			<div class="wp-block-group entry-footer">
-				<!-- wp:post-terms {"term":"category","prefix":"Categories: ","className":"cat-links"} /-->
-				<!-- wp:post-terms {"term":"post_tag","prefix":"Tags: ","className":"tags-links"} /-->
-			</div>
-			<!-- /wp:group -->
 		</article>
 		<!-- /wp:group -->
 
@@ -43,13 +42,13 @@
 
 		<!-- wp:comments -->
 		<div class="wp-block-comments">
-			<!-- wp:comments-title /-->
+			<!-- wp:comments-title {"showPostTitle":false} /-->
 			<!-- wp:comment-template -->
-				<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-				<div class="wp-block-group">
+				<!-- wp:group {"className":"comment-row","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<div class="wp-block-group comment-row">
 					<!-- wp:avatar {"size":48} /-->
-					<!-- wp:group {"layout":{"type":"default"}} -->
-					<div class="wp-block-group">
+					<!-- wp:group {"className":"comment-body","layout":{"type":"default"}} -->
+					<div class="wp-block-group comment-body">
 						<!-- wp:comment-author-name /-->
 						<!-- wp:comment-date /-->
 						<!-- wp:comment-content /-->

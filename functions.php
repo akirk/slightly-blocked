@@ -246,3 +246,13 @@ function slightly_restrict_rest_endpoints( $errors ) {
 
 	return $errors;
 }
+
+/**
+ * Let Webmentions use the same avatar block as regular comments.
+ */
+add_filter( 'get_avatar_comment_types', 'slightly_avatar_comment_types' );
+
+function slightly_avatar_comment_types( $types ) {
+	$types[] = 'mention';
+	return array_unique( $types );
+}
